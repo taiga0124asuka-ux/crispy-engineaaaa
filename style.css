@@ -1,0 +1,72 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#game-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#game-grid {
+    display: grid;
+    /* 3x3 のマス目を作成 */
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    width: 330px;
+    height: 330px;
+    margin: 20px auto;
+    background-color: #a0522d; /* 土の色 */
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* モグラの穴 (ボタン) のスタイル */
+.hole {
+    width: 100px;
+    height: 100px;
+    background-color: #8b4513; /* 穴の色 */
+    border: 3px solid #69330e;
+    border-radius: 50%; /* 円形 */
+    cursor: pointer;
+    transition: transform 0.1s ease;
+    
+    /* モグラが隠れている状態 */
+    transform: translateY(0); 
+}
+
+/* モグラが出現したときのスタイル */
+.mole {
+    background-color: #ffc107; /* モグラの色 */
+    /* モグラが少し持ち上がった状態を表現 */
+    transform: translateY(-10px); 
+}
+
+#start-button {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#start-button:disabled {
+    background-color: #aaa;
+}
+
+#message {
+    margin-top: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #e74c3c;
+}
